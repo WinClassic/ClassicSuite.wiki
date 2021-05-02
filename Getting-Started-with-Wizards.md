@@ -42,3 +42,7 @@ public FirstPage()
 ### What happens if a page didn't link its next page?
 
 `WizardForm` will simply assume it's the end of the wizard and finish after that.
+
+## Learning more
+
+This is the most basic usage of this library, there are pages about [customizing pages](Customizing-visuals-of-pages) and [asynchronous work](Controlling-navigation-within-pages).
