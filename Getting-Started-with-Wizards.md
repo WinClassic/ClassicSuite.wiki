@@ -42,6 +42,13 @@ public FirstPage()
 }
 ```
 
+You can invoke the `WizardForm` by simple passing the starting page in its constructor like:
+
+```cs
+var startPage = new FirstPage();
+var wizard = new WizardForm(startPage);
+```
+
 ### What happens if a page didn't link its next page?
 
 `WizardForm` will simply assume it's the end of the wizard and finish after that.
