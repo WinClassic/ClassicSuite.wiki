@@ -11,7 +11,7 @@
 ```
 5. Start adding controls to the page.
 
-## How to invoke the WizardForm
+## How to consruct the WizardForm
 
 The `WizardForm` is the main component of this library. It controls navigation and the outer interface of pages. There are multiple ways to interface with it.
 
@@ -52,6 +52,18 @@ var wizard = new WizardForm(startPage);
 ### What happens if a page didn't link its next page?
 
 `WizardForm` will simply assume it's the end of the wizard and finish after that.
+
+## Invoking the WizardForm
+
+Since `WizardForm` is just a regular `Form`, it can be invoked like any other `Form`.
+
+```cs
+// If the application loop (Application.Run()) is already running:
+wizardForm.ShowDialog();
+
+// When your entire application uses the wizard interface:
+Application.Run(wizardForm);
+```
 
 ## Learning more
 
