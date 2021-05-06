@@ -3,7 +3,7 @@
 ## Adding a new page
 
 1. Create a new `UserControl`
-2. View the control's code by pressing F7, or right-clicking and selecting "View Code"
+2. View the control's code by pressing <kbd>F7</kbd>, or right-clicking and selecting "View Code"
 3. Change the base type from `UserControl` to `WizardPage`.
 ```diff
 - public partial class MyCoolPage : UserControl
