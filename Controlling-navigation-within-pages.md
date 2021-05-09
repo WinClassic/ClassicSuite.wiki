@@ -20,7 +20,7 @@ namespace Craftplacer.ClassicSuite.Wizards.Example.Pages
         private void Button_Click(object sender, System.EventArgs e)
         {
             // Disable buttons
-            AllowedButtons = Enums.AllowedButtons.None;
+            AllowedButtons = AllowedButton.None;
 
             // Make sure our button is disabled too
             button.Enabled = false;
