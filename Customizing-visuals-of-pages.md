@@ -2,13 +2,13 @@
 
 Depending whether your is starting/ending with your wizard or in the middle of using it, it's important to show more or less graphics. `WizardPage` contains a `PageParts` property which can be used to configure what is being shown to the user.
 
-| `PageParts.Sidebar` | `PageParts.Header` | `PageParts.None` |
+| `PagePart.Sidebar` | `PagePart.Header` | `PagePart.None` |
 | - | - | - |
 | ![](https://crafti.neko.bar/github/sidebar.png) | ![](https://crafti.neko.bar/github/header.png) | ![](https://crafti.neko.bar/github/default.png) |
 
 ## Add header text
 
-When using `PageParts.Header` the `WizardForm` adds a white bar at the top, showing a small icon (often the smaller boxed icon from the sidebar, in context of official Microsoft images) and title text, optionally even a description/subtitle.
+When using `PagePart.Header` the `WizardForm` adds a white bar at the top, showing a small icon (often the smaller boxed icon from the sidebar, in context of official Microsoft images) and title text, optionally even a description/subtitle.
 
 ![](https://crafti.neko.bar/github/header-properties.png)
 
